@@ -1,42 +1,92 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 html,
 body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
   margin: 0;
+  padding: 0;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+:root {
+  --highlight-red: #ff2a2a;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+h1[data-w-id="bca9d76a-b68f-9af1-3f41-9601dc65e99c"][text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color: rgb(255, 255, 255)"],
+h1[data-w-id="bca9d76a-b68f-9af1-3f41-9601dc65e99c"][text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color:rgb(255, 255, 255)"],
+h1[data-w-id="bca9d76a-b68f-9af1-3f41-9601dc65e99c"][text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color: rgb(255,255,255)"],
+h1[data-w-id="bca9d76a-b68f-9af1-3f41-9601dc65e99c"][text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color:rgb(255,255,255)"],
+h1[data-w-id="bca9d76a-b68f-9af1-3f41-9601dc65e99c"][text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color: #fff"],
+h1[data-w-id="bca9d76a-b68f-9af1-3f41-9601dc65e99c"][text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color:#fff"],
+h1[data-w-id="bca9d76a-b68f-9af1-3f41-9601dc65e99c"][text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color: white"],
+h1[data-w-id="bca9d76a-b68f-9af1-3f41-9601dc65e99c"][text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color:white"] {
+  color: var(--highlight-red) !important;
+}
+
+.about-highlight-red[text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color: rgb(255, 255, 255)"],
+.about-highlight-red[text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color:rgb(255, 255, 255)"],
+.about-highlight-red[text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color: rgb(255,255,255)"],
+.about-highlight-red[text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color:rgb(255,255,255)"],
+.about-highlight-red[text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color: #fff"],
+.about-highlight-red[text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color:#fff"],
+.about-highlight-red[text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color: white"],
+.about-highlight-red[text_scrolling_effect="Stagger"] .gsap_split_letter[style*="color:white"],
+.about-highlight-red[text_scrolling_effect="Stagger"] [style*="color: rgb(255, 255, 255)"],
+.about-highlight-red[text_scrolling_effect="Stagger"] [style*="color:rgb(255, 255, 255)"],
+.about-highlight-red[text_scrolling_effect="Stagger"] [style*="color: #fff"],
+.about-highlight-red[text_scrolling_effect="Stagger"] [style*="color:#fff"],
+.about-highlight-red[text_scrolling_effect="Stagger"] [style*="color: white"],
+.about-highlight-red[text_scrolling_effect="Stagger"] [style*="color:white"] {
+  color: var(--highlight-red) !important;
+}
+
+.about-highlight-red {
+  display: inline;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.about-secondary-text {
+  color: rgb(79, 79, 79);
+  white-space: normal;
+}
+
+.custom-shape-stack {
+  width: clamp(120px, 18vw, 260px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  line-height: 0;
+}
+
+.custom-shape-stack .shape-block {
+  display: block;
+  background: #ff1a1a;
+}
+
+.custom-shape-stack .shape-square {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.custom-shape-stack .shape-triangle {
+  width: 82%;
+  aspect-ratio: 1.3 / 1;
+  clip-path: polygon(50% 0, 0 100%, 100% 100%);
+}
+
+.custom-shape-stack .shape-circle {
+  width: 88%;
+  aspect-ratio: 1 / 1;
+  border-radius: 9999px;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
 }
